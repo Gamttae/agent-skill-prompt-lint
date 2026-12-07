@@ -1,6 +1,6 @@
 ---
 name: prompt-lint
-description: Lint a prompt (system prompt, Custom GPT instruction, or task prompt) for the things that make AI output vague, off-format, or off-scope: missing output format, vague verbs, no constraints, no examples, and contradictions. Works in Claude Code, Codex, and Gemini CLI as a skill, and in ChatGPT or Gemini chat as a pasted playbook. Use before saving a Custom GPT or Gem instruction, when the AI keeps missing the format, or when a prompt keeps growing.
+description: "Lint a prompt (system prompt, Custom GPT instruction, or task prompt) for the things that make AI output vague, off-format, or off-scope: missing output format, vague verbs, no constraints, no examples, and contradictions. Works in Claude Code, Codex, and Gemini CLI as a skill, and in ChatGPT or Gemini chat as a pasted playbook. Use before saving a Custom GPT or Gem instruction, when the AI keeps missing the format, or when a prompt keeps growing."
 ---
 
 # Prompt lint
